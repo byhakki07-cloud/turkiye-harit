@@ -1,0 +1,2401 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c01f67ac892dacf463d41b01df3c71f8 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c01f67ac892dacf463d41b01df3c71f8" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c01f67ac892dacf463d41b01df3c71f8 = L.map(
+                "map_c01f67ac892dacf463d41b01df3c71f8",
+                {
+                    center: [39.93, 35.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d7b78b4316e55214c0ea8d682992cbae = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d7b78b4316e55214c0ea8d682992cbae.addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+            var circle_a27ba9632f6168f2986e725cf516d539 = L.circle(
+                [39.726394531135746, 41.32388876299772],
+                {"bubblingMouseEvents": true, "color": "teal", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "teal", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_4a45614a563a798095295a6e98e58412 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_449b881f5937b020534c9323d8feb929 = $(`<div id="html_449b881f5937b020534c9323d8feb929" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_4a45614a563a798095295a6e98e58412.setContent(html_449b881f5937b020534c9323d8feb929);
+            
+        
+
+        circle_a27ba9632f6168f2986e725cf516d539.bindPopup(popup_4a45614a563a798095295a6e98e58412)
+        ;
+
+        
+    
+    
+            var circle_adfd5e19fabd91c6b361f6fca0e0c999 = L.circle(
+                [37.35579071567256, 38.58013257359081],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_95eca11d5fe2f401ff5c9e163f27c526 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_6c0822dc1984b159ec13b9e012c1392a = $(`<div id="html_6c0822dc1984b159ec13b9e012c1392a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_95eca11d5fe2f401ff5c9e163f27c526.setContent(html_6c0822dc1984b159ec13b9e012c1392a);
+            
+        
+
+        circle_adfd5e19fabd91c6b361f6fca0e0c999.bindPopup(popup_95eca11d5fe2f401ff5c9e163f27c526)
+        ;
+
+        
+    
+    
+            var circle_97a27b1a40f4eefd4a8b4a80be500dcb = L.circle(
+                [40.050864331287826, 41.66556416002811],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_e466d3e87048d6d7692632624b1a639a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_eba8896f939302e19175cb5b515d791c = $(`<div id="html_eba8896f939302e19175cb5b515d791c" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_e466d3e87048d6d7692632624b1a639a.setContent(html_eba8896f939302e19175cb5b515d791c);
+            
+        
+
+        circle_97a27b1a40f4eefd4a8b4a80be500dcb.bindPopup(popup_e466d3e87048d6d7692632624b1a639a)
+        ;
+
+        
+    
+    
+            var circle_2b433ba1d49472f379332b19c23ada1a = L.circle(
+                [40.92942918488527, 36.59854515590565],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_c7d9bf3fdeee7424cd5195c3c3cbbbb2 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ecaf250932589f4c2eeca0719bd03b2e = $(`<div id="html_ecaf250932589f4c2eeca0719bd03b2e" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_c7d9bf3fdeee7424cd5195c3c3cbbbb2.setContent(html_ecaf250932589f4c2eeca0719bd03b2e);
+            
+        
+
+        circle_2b433ba1d49472f379332b19c23ada1a.bindPopup(popup_c7d9bf3fdeee7424cd5195c3c3cbbbb2)
+        ;
+
+        
+    
+    
+            var circle_09ac18a201b90d11dbe737796317089f = L.circle(
+                [39.84681166533888, 32.658325319536154],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_55896c626cbd63eb62bf424f10462751 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1b46c98c4320d149e70103e59560546e = $(`<div id="html_1b46c98c4320d149e70103e59560546e" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_55896c626cbd63eb62bf424f10462751.setContent(html_1b46c98c4320d149e70103e59560546e);
+            
+        
+
+        circle_09ac18a201b90d11dbe737796317089f.bindPopup(popup_55896c626cbd63eb62bf424f10462751)
+        ;
+
+        
+    
+    
+            var circle_1ade5ce7468af46fcec75ffae0dd7788 = L.circle(
+                [40.14328510300026, 30.179028475977255],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_893e09329550a64436df837baff1f445 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_45b2741b975d015c23ab9a853a716626 = $(`<div id="html_45b2741b975d015c23ab9a853a716626" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_893e09329550a64436df837baff1f445.setContent(html_45b2741b975d015c23ab9a853a716626);
+            
+        
+
+        circle_1ade5ce7468af46fcec75ffae0dd7788.bindPopup(popup_893e09329550a64436df837baff1f445)
+        ;
+
+        
+    
+    
+            var circle_9e54aeab2e0dd93aad665ab35f8f6b8c = L.circle(
+                [36.88636151922988, 30.677523633062087],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_91253d70ecd4c8f16ebf8ef07ad7f351 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9aad984e0843eff6f8dda1fc42f9f1a7 = $(`<div id="html_9aad984e0843eff6f8dda1fc42f9f1a7" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_91253d70ecd4c8f16ebf8ef07ad7f351.setContent(html_9aad984e0843eff6f8dda1fc42f9f1a7);
+            
+        
+
+        circle_9e54aeab2e0dd93aad665ab35f8f6b8c.bindPopup(popup_91253d70ecd4c8f16ebf8ef07ad7f351)
+        ;
+
+        
+    
+    
+            var circle_3b35678db4cbaaa4d6b7886c88aab01a = L.circle(
+                [39.85844294618852, 30.200321507486375],
+                {"bubblingMouseEvents": true, "color": "teal", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "teal", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_e16178ea1720525b74184852efd6255b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_82e02283d91deef5500526cf00a4ae24 = $(`<div id="html_82e02283d91deef5500526cf00a4ae24" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_e16178ea1720525b74184852efd6255b.setContent(html_82e02283d91deef5500526cf00a4ae24);
+            
+        
+
+        circle_3b35678db4cbaaa4d6b7886c88aab01a.bindPopup(popup_e16178ea1720525b74184852efd6255b)
+        ;
+
+        
+    
+    
+            var circle_10a1fd89dd87fd03777c1ce20dd7a911 = L.circle(
+                [39.93552153349941, 29.10475998074046],
+                {"bubblingMouseEvents": true, "color": "teal", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "teal", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_5ad4e2ce59bee0927525607a51fd0d61 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8e6a5d2528e066373a36c1307e5e422a = $(`<div id="html_8e6a5d2528e066373a36c1307e5e422a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_5ad4e2ce59bee0927525607a51fd0d61.setContent(html_8e6a5d2528e066373a36c1307e5e422a);
+            
+        
+
+        circle_10a1fd89dd87fd03777c1ce20dd7a911.bindPopup(popup_5ad4e2ce59bee0927525607a51fd0d61)
+        ;
+
+        
+    
+    
+            var circle_4b6774c515019b8dd0e62a816cc9aae1 = L.circle(
+                [37.61708952706937, 34.494978339930974],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_e1c7760beb5351b8919dd2832496c1a2 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_d05ad0aa488fc6ee7bcd5df572cb45fe = $(`<div id="html_d05ad0aa488fc6ee7bcd5df572cb45fe" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_e1c7760beb5351b8919dd2832496c1a2.setContent(html_d05ad0aa488fc6ee7bcd5df572cb45fe);
+            
+        
+
+        circle_4b6774c515019b8dd0e62a816cc9aae1.bindPopup(popup_e1c7760beb5351b8919dd2832496c1a2)
+        ;
+
+        
+    
+    
+            var circle_ad1f6e66f7a3ae63d6f8ed44d2ff5c43 = L.circle(
+                [41.39307306713819, 28.83211229350732],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_832c7bd753d0d442e754878c87a0205d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_964649d8860195c1f8ab2425ccdb476a = $(`<div id="html_964649d8860195c1f8ab2425ccdb476a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_832c7bd753d0d442e754878c87a0205d.setContent(html_964649d8860195c1f8ab2425ccdb476a);
+            
+        
+
+        circle_ad1f6e66f7a3ae63d6f8ed44d2ff5c43.bindPopup(popup_832c7bd753d0d442e754878c87a0205d)
+        ;
+
+        
+    
+    
+            var circle_46c02be9dc481883b92b29a1ea1dd49b = L.circle(
+                [37.047176056614624, 30.775413603169977],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_ad172176897e0b6c408345cd9cbff751 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ae922c1244e502ea508c5c7a94fd7c22 = $(`<div id="html_ae922c1244e502ea508c5c7a94fd7c22" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_ad172176897e0b6c408345cd9cbff751.setContent(html_ae922c1244e502ea508c5c7a94fd7c22);
+            
+        
+
+        circle_46c02be9dc481883b92b29a1ea1dd49b.bindPopup(popup_ad172176897e0b6c408345cd9cbff751)
+        ;
+
+        
+    
+    
+            var circle_fa70f356f2a4667183ba15efc8f065b8 = L.circle(
+                [37.88312662994702, 39.84005049585527],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_1c9261b86dde08a6be883d3a826ca822 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_95033d58e5bc7d7da96cd86aa7cdad04 = $(`<div id="html_95033d58e5bc7d7da96cd86aa7cdad04" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_1c9261b86dde08a6be883d3a826ca822.setContent(html_95033d58e5bc7d7da96cd86aa7cdad04);
+            
+        
+
+        circle_fa70f356f2a4667183ba15efc8f065b8.bindPopup(popup_1c9261b86dde08a6be883d3a826ca822)
+        ;
+
+        
+    
+    
+            var circle_480afb91d6c43087274bab8e50236060 = L.circle(
+                [39.78815485448453, 30.38842442579983],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cadetblue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_145b33e7b20551b6297a64b95d08256f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c79fc0e6bc4e30d131aa929d39f2f316 = $(`<div id="html_c79fc0e6bc4e30d131aa929d39f2f316" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_145b33e7b20551b6297a64b95d08256f.setContent(html_c79fc0e6bc4e30d131aa929d39f2f316);
+            
+        
+
+        circle_480afb91d6c43087274bab8e50236060.bindPopup(popup_145b33e7b20551b6297a64b95d08256f)
+        ;
+
+        
+    
+    
+            var circle_d5a040de33f5e9f7cf0dfd1fa3eff97d = L.circle(
+                [36.61001925447375, 30.97741095609919],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_d7cf34086037a932f5f02e9fe0742537 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9137e6eeb9460f7b37d4daf8dbb9fb1e = $(`<div id="html_9137e6eeb9460f7b37d4daf8dbb9fb1e" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_d7cf34086037a932f5f02e9fe0742537.setContent(html_9137e6eeb9460f7b37d4daf8dbb9fb1e);
+            
+        
+
+        circle_d5a040de33f5e9f7cf0dfd1fa3eff97d.bindPopup(popup_d7cf34086037a932f5f02e9fe0742537)
+        ;
+
+        
+    
+    
+            var circle_af946d5a5ff77b6b3a298cadc2061a54 = L.circle(
+                [38.52040429306233, 26.783167169323807],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_75b1f71fbcab1f59731c5e58201b759e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1eeaab7d177c62f51b2df563bbdebefa = $(`<div id="html_1eeaab7d177c62f51b2df563bbdebefa" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_75b1f71fbcab1f59731c5e58201b759e.setContent(html_1eeaab7d177c62f51b2df563bbdebefa);
+            
+        
+
+        circle_af946d5a5ff77b6b3a298cadc2061a54.bindPopup(popup_75b1f71fbcab1f59731c5e58201b759e)
+        ;
+
+        
+    
+    
+            var circle_b4c10a346997d00a44e5446d8fffa1cc = L.circle(
+                [41.093558542452904, 30.412684332073695],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_c5fcc9c9b2d12cf33de9a1b87ca2278e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e9ebc7ea538d3242232f9c48613b58f1 = $(`<div id="html_e9ebc7ea538d3242232f9c48613b58f1" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_c5fcc9c9b2d12cf33de9a1b87ca2278e.setContent(html_e9ebc7ea538d3242232f9c48613b58f1);
+            
+        
+
+        circle_b4c10a346997d00a44e5446d8fffa1cc.bindPopup(popup_c5fcc9c9b2d12cf33de9a1b87ca2278e)
+        ;
+
+        
+    
+    
+            var circle_54326f23c9cf61323970c1ef5e871d60 = L.circle(
+                [39.573452359674775, 26.34719049824892],
+                {"bubblingMouseEvents": true, "color": "teal", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "teal", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_b1372f1f789e80c2d3eaddb2a70793b8 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_293801067b4fcf9db06b7c6514bbf5ac = $(`<div id="html_293801067b4fcf9db06b7c6514bbf5ac" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_b1372f1f789e80c2d3eaddb2a70793b8.setContent(html_293801067b4fcf9db06b7c6514bbf5ac);
+            
+        
+
+        circle_54326f23c9cf61323970c1ef5e871d60.bindPopup(popup_b1372f1f789e80c2d3eaddb2a70793b8)
+        ;
+
+        
+    
+    
+            var circle_fc07ff835ed8f378d72436d8fe650179 = L.circle(
+                [41.123328098367054, 29.157518812367922],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_e6db33106f1d0a52574a5d0d1ac18080 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_40fe4fbb889d6c6b0df26eb77d4e343a = $(`<div id="html_40fe4fbb889d6c6b0df26eb77d4e343a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_e6db33106f1d0a52574a5d0d1ac18080.setContent(html_40fe4fbb889d6c6b0df26eb77d4e343a);
+            
+        
+
+        circle_fc07ff835ed8f378d72436d8fe650179.bindPopup(popup_e6db33106f1d0a52574a5d0d1ac18080)
+        ;
+
+        
+    
+    
+            var circle_804f926197e9c2e1a6be40e59d38f9e9 = L.circle(
+                [40.85438400020657, 31.415760294678062],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_48bbee2c1e9c550b16e4649e1f46c559 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c51aa4a1c1c19d0a1c821af1205e1d0d = $(`<div id="html_c51aa4a1c1c19d0a1c821af1205e1d0d" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_48bbee2c1e9c550b16e4649e1f46c559.setContent(html_c51aa4a1c1c19d0a1c821af1205e1d0d);
+            
+        
+
+        circle_804f926197e9c2e1a6be40e59d38f9e9.bindPopup(popup_48bbee2c1e9c550b16e4649e1f46c559)
+        ;
+
+        
+    
+    
+            var circle_444d8877fde3424fe812e0a68fc84393 = L.circle(
+                [37.0176441016164, 37.5137322681028],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_90c0675c287e9b21573a797c06c5c49a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e7b328351168b45d1b536d0cad9e22ae = $(`<div id="html_e7b328351168b45d1b536d0cad9e22ae" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_90c0675c287e9b21573a797c06c5c49a.setContent(html_e7b328351168b45d1b536d0cad9e22ae);
+            
+        
+
+        circle_444d8877fde3424fe812e0a68fc84393.bindPopup(popup_90c0675c287e9b21573a797c06c5c49a)
+        ;
+
+        
+    
+    
+            var circle_b030572793b70456f382170ead38f40d = L.circle(
+                [37.34604023206757, 35.65890313010201],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_2c291d18653b5f5a3167b7dc551552d0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8a979c65c2710d4b97d709b90bc29c0a = $(`<div id="html_8a979c65c2710d4b97d709b90bc29c0a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_2c291d18653b5f5a3167b7dc551552d0.setContent(html_8a979c65c2710d4b97d709b90bc29c0a);
+            
+        
+
+        circle_b030572793b70456f382170ead38f40d.bindPopup(popup_2c291d18653b5f5a3167b7dc551552d0)
+        ;
+
+        
+    
+    
+            var circle_3321f0aef2449a62e34823aaaed8258d = L.circle(
+                [37.503809059549425, 32.6755230305435],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_37965466eb51e9d0238887672254c841 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_3f30a3cfa2001655bcfc8efdb00bbc30 = $(`<div id="html_3f30a3cfa2001655bcfc8efdb00bbc30" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_37965466eb51e9d0238887672254c841.setContent(html_3f30a3cfa2001655bcfc8efdb00bbc30);
+            
+        
+
+        circle_3321f0aef2449a62e34823aaaed8258d.bindPopup(popup_37965466eb51e9d0238887672254c841)
+        ;
+
+        
+    
+    
+            var circle_7deadc1b9134a380792a3a0a3bde6079 = L.circle(
+                [37.2366133579913, 35.39789895096431],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_d5e009425be2cdfb7d409d7ba7ed082f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f059b8c74440dbc05135ea3317784763 = $(`<div id="html_f059b8c74440dbc05135ea3317784763" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_d5e009425be2cdfb7d409d7ba7ed082f.setContent(html_f059b8c74440dbc05135ea3317784763);
+            
+        
+
+        circle_7deadc1b9134a380792a3a0a3bde6079.bindPopup(popup_d5e009425be2cdfb7d409d7ba7ed082f)
+        ;
+
+        
+    
+    
+            var circle_4fd9fc8ec4520ee907d7243f732105c2 = L.circle(
+                [41.399689261023056, 29.017208922824057],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_01346cc182d67f9fdbd4877df7363cad = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_df5cf837c8f93a9c03be1ac126fa072a = $(`<div id="html_df5cf837c8f93a9c03be1ac126fa072a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_01346cc182d67f9fdbd4877df7363cad.setContent(html_df5cf837c8f93a9c03be1ac126fa072a);
+            
+        
+
+        circle_4fd9fc8ec4520ee907d7243f732105c2.bindPopup(popup_01346cc182d67f9fdbd4877df7363cad)
+        ;
+
+        
+    
+    
+            var circle_3335b759803f0e504e4418512f10e197 = L.circle(
+                [40.959219511033034, 36.08249198785891],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_72ce1fed1c2c7f7ce9ce805830d8998d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_74bfe898f8328923e1cf5f65914f3c60 = $(`<div id="html_74bfe898f8328923e1cf5f65914f3c60" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_72ce1fed1c2c7f7ce9ce805830d8998d.setContent(html_74bfe898f8328923e1cf5f65914f3c60);
+            
+        
+
+        circle_3335b759803f0e504e4418512f10e197.bindPopup(popup_72ce1fed1c2c7f7ce9ce805830d8998d)
+        ;
+
+        
+    
+    
+            var circle_7f85c8155604edf69e97d11f40038ed7 = L.circle(
+                [40.37425707987264, 29.022693538912574],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_bd2c7d6a1e53e5ccf027cc0a2cea217c = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9de27d3bec16ebc8f7056a4a75f8e010 = $(`<div id="html_9de27d3bec16ebc8f7056a4a75f8e010" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_bd2c7d6a1e53e5ccf027cc0a2cea217c.setContent(html_9de27d3bec16ebc8f7056a4a75f8e010);
+            
+        
+
+        circle_7f85c8155604edf69e97d11f40038ed7.bindPopup(popup_bd2c7d6a1e53e5ccf027cc0a2cea217c)
+        ;
+
+        
+    
+    
+            var circle_20f092717a67f619d473d57f2d3c61dd = L.circle(
+                [40.12844035283475, 41.075251073521386],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_cc5db06bfba0d1825690f25217e0ad3f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_640eec8f0673eb7ff6e66169af59f199 = $(`<div id="html_640eec8f0673eb7ff6e66169af59f199" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_cc5db06bfba0d1825690f25217e0ad3f.setContent(html_640eec8f0673eb7ff6e66169af59f199);
+            
+        
+
+        circle_20f092717a67f619d473d57f2d3c61dd.bindPopup(popup_cc5db06bfba0d1825690f25217e0ad3f)
+        ;
+
+        
+    
+    
+            var circle_970768877279b7df24ee905f8507378f = L.circle(
+                [36.81540712286671, 30.970930314564587],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_96d318dcd2354e18ee426189f9a8e747 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1a84a06fbfe229673f6ceff8b26d3c0d = $(`<div id="html_1a84a06fbfe229673f6ceff8b26d3c0d" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_96d318dcd2354e18ee426189f9a8e747.setContent(html_1a84a06fbfe229673f6ceff8b26d3c0d);
+            
+        
+
+        circle_970768877279b7df24ee905f8507378f.bindPopup(popup_96d318dcd2354e18ee426189f9a8e747)
+        ;
+
+        
+    
+    
+            var circle_466d675c1c3fe61bb8dd327ba777ced8 = L.circle(
+                [37.81950285889078, 32.27504529287712],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_a2ebbbdabd554af16646d98346533644 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e597849107ffe35e193625d8ae012117 = $(`<div id="html_e597849107ffe35e193625d8ae012117" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_a2ebbbdabd554af16646d98346533644.setContent(html_e597849107ffe35e193625d8ae012117);
+            
+        
+
+        circle_466d675c1c3fe61bb8dd327ba777ced8.bindPopup(popup_a2ebbbdabd554af16646d98346533644)
+        ;
+
+        
+    
+    
+            var circle_2aba3257219e5d6c6d4383addb308770 = L.circle(
+                [40.68887631241421, 30.682890157377724],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_e35dcd6331268aaca3c1e37777137522 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1b9513ce7523476b31d6d15fd90e0813 = $(`<div id="html_1b9513ce7523476b31d6d15fd90e0813" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_e35dcd6331268aaca3c1e37777137522.setContent(html_1b9513ce7523476b31d6d15fd90e0813);
+            
+        
+
+        circle_2aba3257219e5d6c6d4383addb308770.bindPopup(popup_e35dcd6331268aaca3c1e37777137522)
+        ;
+
+        
+    
+    
+            var circle_51d0c46008541e0c950b20ac8aa453d8 = L.circle(
+                [37.9229016398811, 40.449932217932634],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_ae7aafa2de7cce265825edc288d2f101 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9937779655b38a35cdab404c52b59b4f = $(`<div id="html_9937779655b38a35cdab404c52b59b4f" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_ae7aafa2de7cce265825edc288d2f101.setContent(html_9937779655b38a35cdab404c52b59b4f);
+            
+        
+
+        circle_51d0c46008541e0c950b20ac8aa453d8.bindPopup(popup_ae7aafa2de7cce265825edc288d2f101)
+        ;
+
+        
+    
+    
+            var circle_2a493a86bb28b7bcde2265a5f2040942 = L.circle(
+                [37.06909298539799, 37.11655645048854],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_f07d5eafced42e8a010f3a3bd9d818db = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_156128d53775a9657d0b3e27e987dc20 = $(`<div id="html_156128d53775a9657d0b3e27e987dc20" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_f07d5eafced42e8a010f3a3bd9d818db.setContent(html_156128d53775a9657d0b3e27e987dc20);
+            
+        
+
+        circle_2a493a86bb28b7bcde2265a5f2040942.bindPopup(popup_f07d5eafced42e8a010f3a3bd9d818db)
+        ;
+
+        
+    
+    
+            var circle_0ccf6c196da3e5b8c114ec1090bb1407 = L.circle(
+                [37.90296244679556, 32.333433494240204],
+                {"bubblingMouseEvents": true, "color": "teal", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "teal", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_6217ca84064b37100b71c79e0d7007b2 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_158029c6927305c3534008663e567e1a = $(`<div id="html_158029c6927305c3534008663e567e1a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_6217ca84064b37100b71c79e0d7007b2.setContent(html_158029c6927305c3534008663e567e1a);
+            
+        
+
+        circle_0ccf6c196da3e5b8c114ec1090bb1407.bindPopup(popup_6217ca84064b37100b71c79e0d7007b2)
+        ;
+
+        
+    
+    
+            var circle_bb0c3cc820814236368cf2f6972d106e = L.circle(
+                [41.02769734671626, 31.093659151687383],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_ad3de1a6891d9ad06f3218ce2481e330 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_237892663721594ca53e914120ccb16a = $(`<div id="html_237892663721594ca53e914120ccb16a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_ad3de1a6891d9ad06f3218ce2481e330.setContent(html_237892663721594ca53e914120ccb16a);
+            
+        
+
+        circle_bb0c3cc820814236368cf2f6972d106e.bindPopup(popup_ad3de1a6891d9ad06f3218ce2481e330)
+        ;
+
+        
+    
+    
+            var circle_0c08224a617e1c2f501e7da6f07fd1ea = L.circle(
+                [40.30832449703009, 28.764178068187263],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_bf29164e835dee755308fed57493f315 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_eb23630c03a4cdbbc1fb81c89eb03b03 = $(`<div id="html_eb23630c03a4cdbbc1fb81c89eb03b03" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_bf29164e835dee755308fed57493f315.setContent(html_eb23630c03a4cdbbc1fb81c89eb03b03);
+            
+        
+
+        circle_0c08224a617e1c2f501e7da6f07fd1ea.bindPopup(popup_bf29164e835dee755308fed57493f315)
+        ;
+
+        
+    
+    
+            var circle_4fabbcfaeca613f1c1138fdb80b4c92b = L.circle(
+                [37.93378882580126, 34.37625900945446],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_6131a63e50d9093e6d96cb0f9c9873fc = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ed834c612e3bb97a344bf12ec2cb36d8 = $(`<div id="html_ed834c612e3bb97a344bf12ec2cb36d8" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_6131a63e50d9093e6d96cb0f9c9873fc.setContent(html_ed834c612e3bb97a344bf12ec2cb36d8);
+            
+        
+
+        circle_4fabbcfaeca613f1c1138fdb80b4c92b.bindPopup(popup_6131a63e50d9093e6d96cb0f9c9873fc)
+        ;
+
+        
+    
+    
+            var circle_e7df2259fe09f0b2cc20aab34587e535 = L.circle(
+                [36.73829493682484, 35.43479467461167],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_b9267248c461e718471729741c314678 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_eb6b5e7bf61650b22e63d48cc7932c06 = $(`<div id="html_eb6b5e7bf61650b22e63d48cc7932c06" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_b9267248c461e718471729741c314678.setContent(html_eb6b5e7bf61650b22e63d48cc7932c06);
+            
+        
+
+        circle_e7df2259fe09f0b2cc20aab34587e535.bindPopup(popup_b9267248c461e718471729741c314678)
+        ;
+
+        
+    
+    
+            var circle_768ede9d69b79fe2e1dde695183a9e7f = L.circle(
+                [37.57052735665335, 38.133570986445626],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_8f0be3ec0da72c44b6c65053a394bb03 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9630d1da68475f168700c0ed5864381c = $(`<div id="html_9630d1da68475f168700c0ed5864381c" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_8f0be3ec0da72c44b6c65053a394bb03.setContent(html_9630d1da68475f168700c0ed5864381c);
+            
+        
+
+        circle_768ede9d69b79fe2e1dde695183a9e7f.bindPopup(popup_8f0be3ec0da72c44b6c65053a394bb03)
+        ;
+
+        
+    
+    
+            var circle_21a44dd5b43fe56643dc7d7cebe113a8 = L.circle(
+                [41.09059089540566, 31.297363090808414],
+                {"bubblingMouseEvents": true, "color": "teal", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "teal", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_1d848ea1435cb540ca7c1c1937490bd6 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_bc0e9d08941e1b95281dab638094b3b4 = $(`<div id="html_bc0e9d08941e1b95281dab638094b3b4" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_1d848ea1435cb540ca7c1c1937490bd6.setContent(html_bc0e9d08941e1b95281dab638094b3b4);
+            
+        
+
+        circle_21a44dd5b43fe56643dc7d7cebe113a8.bindPopup(popup_1d848ea1435cb540ca7c1c1937490bd6)
+        ;
+
+        
+    
+    
+            var circle_b04f5c4393bed2c8afa3d06f0d557d26 = L.circle(
+                [40.81042128704697, 31.267031302241026],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_3cf73e0efa4db2d6cb9e605e18a79170 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_3a746ec455a9ffd39e0af793821a7744 = $(`<div id="html_3a746ec455a9ffd39e0af793821a7744" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_3cf73e0efa4db2d6cb9e605e18a79170.setContent(html_3a746ec455a9ffd39e0af793821a7744);
+            
+        
+
+        circle_b04f5c4393bed2c8afa3d06f0d557d26.bindPopup(popup_3cf73e0efa4db2d6cb9e605e18a79170)
+        ;
+
+        
+    
+    
+            var circle_f648634265af5b2dc4604aa557af111e = L.circle(
+                [37.02450731630019, 37.691737018805355],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_b5558ddfb5e98c1ef1679a2d8c7ec42f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_38c0c0669f4cc42817b7c526c2c37ac3 = $(`<div id="html_38c0c0669f4cc42817b7c526c2c37ac3" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_b5558ddfb5e98c1ef1679a2d8c7ec42f.setContent(html_38c0c0669f4cc42817b7c526c2c37ac3);
+            
+        
+
+        circle_f648634265af5b2dc4604aa557af111e.bindPopup(popup_b5558ddfb5e98c1ef1679a2d8c7ec42f)
+        ;
+
+        
+    
+    
+            var circle_41296826f057b856507683c5ef5f0af3 = L.circle(
+                [40.79592926356547, 29.348631186411506],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_3f35f1c829bb3ca9f2b8bf2a65e7eba0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c76eb203dc4f36f75af70948896a534b = $(`<div id="html_c76eb203dc4f36f75af70948896a534b" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_3f35f1c829bb3ca9f2b8bf2a65e7eba0.setContent(html_c76eb203dc4f36f75af70948896a534b);
+            
+        
+
+        circle_41296826f057b856507683c5ef5f0af3.bindPopup(popup_3f35f1c829bb3ca9f2b8bf2a65e7eba0)
+        ;
+
+        
+    
+    
+            var circle_3fecf9edd91a795278babe7701261a49 = L.circle(
+                [39.9739222286737, 29.206020320974545],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_4178e3ea0fcc446549bb2225aa71b14f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_19616327093e3a569c1a18aa5640bcad = $(`<div id="html_19616327093e3a569c1a18aa5640bcad" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_4178e3ea0fcc446549bb2225aa71b14f.setContent(html_19616327093e3a569c1a18aa5640bcad);
+            
+        
+
+        circle_3fecf9edd91a795278babe7701261a49.bindPopup(popup_4178e3ea0fcc446549bb2225aa71b14f)
+        ;
+
+        
+    
+    
+            var circle_e328355cd5de68f0dbcd99881ed53caa = L.circle(
+                [37.119833483365234, 35.533006745131736],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_4270a3eb10b9d58cb01f027e6f83b6d9 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ac5750586e5609dbba801fe4080049a6 = $(`<div id="html_ac5750586e5609dbba801fe4080049a6" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_4270a3eb10b9d58cb01f027e6f83b6d9.setContent(html_ac5750586e5609dbba801fe4080049a6);
+            
+        
+
+        circle_e328355cd5de68f0dbcd99881ed53caa.bindPopup(popup_4270a3eb10b9d58cb01f027e6f83b6d9)
+        ;
+
+        
+    
+    
+            var circle_6abde6c0484e2c8cfe27e1cfee90fa07 = L.circle(
+                [39.828773065265864, 29.083573712556642],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_6756ab0de3d3de4525ecb87624621538 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ed73d03f8b37ef24ffdd37a85929b689 = $(`<div id="html_ed73d03f8b37ef24ffdd37a85929b689" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_6756ab0de3d3de4525ecb87624621538.setContent(html_ed73d03f8b37ef24ffdd37a85929b689);
+            
+        
+
+        circle_6abde6c0484e2c8cfe27e1cfee90fa07.bindPopup(popup_6756ab0de3d3de4525ecb87624621538)
+        ;
+
+        
+    
+    
+            var circle_5d7fd85a61ae7e7e8c7fcca1ca4d9291 = L.circle(
+                [37.94557882695442, 40.4664185038845],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_d5ccc3f27a95da664c9dd142c0be96c1 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_7e2f919c20382450e6d010dff109a729 = $(`<div id="html_7e2f919c20382450e6d010dff109a729" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_d5ccc3f27a95da664c9dd142c0be96c1.setContent(html_7e2f919c20382450e6d010dff109a729);
+            
+        
+
+        circle_5d7fd85a61ae7e7e8c7fcca1ca4d9291.bindPopup(popup_d5ccc3f27a95da664c9dd142c0be96c1)
+        ;
+
+        
+    
+    
+            var circle_b56faccf393edfc9781cdae30e935c54 = L.circle(
+                [39.048353538021175, 35.20946029765349],
+                {"bubblingMouseEvents": true, "color": "teal", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "teal", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_acce5032ed71c0d95bcd1d4863b09b36 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_0e827954cd0a9e4c7188177bb0ed1a43 = $(`<div id="html_0e827954cd0a9e4c7188177bb0ed1a43" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_acce5032ed71c0d95bcd1d4863b09b36.setContent(html_0e827954cd0a9e4c7188177bb0ed1a43);
+            
+        
+
+        circle_b56faccf393edfc9781cdae30e935c54.bindPopup(popup_acce5032ed71c0d95bcd1d4863b09b36)
+        ;
+
+        
+    
+    
+            var circle_b61610c49b91687862efcaa8a8473155 = L.circle(
+                [36.89225682265401, 35.46004974793786],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_34d969797495b47637692e9eff74dd94 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_751cd4426b931e93b756847f149870d6 = $(`<div id="html_751cd4426b931e93b756847f149870d6" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_34d969797495b47637692e9eff74dd94.setContent(html_751cd4426b931e93b756847f149870d6);
+            
+        
+
+        circle_b61610c49b91687862efcaa8a8473155.bindPopup(popup_34d969797495b47637692e9eff74dd94)
+        ;
+
+        
+    
+    
+            var circle_fa176b795f8b70fcff9b990b45f9ad2e = L.circle(
+                [40.01109558144018, 30.900361679937493],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_96ab903e7c9081937ba70df5d8ac895f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9d13411b8f3201a04a4674e55c58f16a = $(`<div id="html_9d13411b8f3201a04a4674e55c58f16a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_96ab903e7c9081937ba70df5d8ac895f.setContent(html_9d13411b8f3201a04a4674e55c58f16a);
+            
+        
+
+        circle_fa176b795f8b70fcff9b990b45f9ad2e.bindPopup(popup_96ab903e7c9081937ba70df5d8ac895f)
+        ;
+
+        
+    
+    
+            var circle_163088725157532df8ed9f3ac71ed889 = L.circle(
+                [37.45192471261099, 38.656269077781744],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_ce8fcbb6407b4a993f978b40fe520fce = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_74377dded8ccd55fa59395d4c6a8d04a = $(`<div id="html_74377dded8ccd55fa59395d4c6a8d04a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_ce8fcbb6407b4a993f978b40fe520fce.setContent(html_74377dded8ccd55fa59395d4c6a8d04a);
+            
+        
+
+        circle_163088725157532df8ed9f3ac71ed889.bindPopup(popup_ce8fcbb6407b4a993f978b40fe520fce)
+        ;
+
+        
+    
+    
+            var circle_41e1c4830bb21e5236796f8edef095a6 = L.circle(
+                [36.776182043111184, 37.672852509625365],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_dcd8c5425f58daf55276773899c4d469 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_63ff82068b33519fd849a9c6cdd839be = $(`<div id="html_63ff82068b33519fd849a9c6cdd839be" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_dcd8c5425f58daf55276773899c4d469.setContent(html_63ff82068b33519fd849a9c6cdd839be);
+            
+        
+
+        circle_41e1c4830bb21e5236796f8edef095a6.bindPopup(popup_dcd8c5425f58daf55276773899c4d469)
+        ;
+
+        
+    
+    
+            var circle_64b71f947dc3cc8586fe183149b01c8c = L.circle(
+                [40.62400383009457, 31.5090233708481],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_6924b7051357705497a6cba6a0532980 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_882894c8600523dfe80c550813186155 = $(`<div id="html_882894c8600523dfe80c550813186155" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_6924b7051357705497a6cba6a0532980.setContent(html_882894c8600523dfe80c550813186155);
+            
+        
+
+        circle_64b71f947dc3cc8586fe183149b01c8c.bindPopup(popup_6924b7051357705497a6cba6a0532980)
+        ;
+
+        
+    
+    
+            var circle_02535e6a996cf62c8dc87ef357f2c91f = L.circle(
+                [37.66054323089406, 38.432097392672],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_3393f9ad53c208ff9bf76058a82ff1fd = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_144c7fe5cae5ce8a243998c8e6727ba7 = $(`<div id="html_144c7fe5cae5ce8a243998c8e6727ba7" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_3393f9ad53c208ff9bf76058a82ff1fd.setContent(html_144c7fe5cae5ce8a243998c8e6727ba7);
+            
+        
+
+        circle_02535e6a996cf62c8dc87ef357f2c91f.bindPopup(popup_3393f9ad53c208ff9bf76058a82ff1fd)
+        ;
+
+        
+    
+    
+            var circle_cec1cffeaf6c49d4108d87f5408308b1 = L.circle(
+                [37.81377419607901, 40.3731554556137],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_2154f603bea8ded17b8feab5c5b0bbe1 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8f16cae2d6291f36febab257d594590d = $(`<div id="html_8f16cae2d6291f36febab257d594590d" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_2154f603bea8ded17b8feab5c5b0bbe1.setContent(html_8f16cae2d6291f36febab257d594590d);
+            
+        
+
+        circle_cec1cffeaf6c49d4108d87f5408308b1.bindPopup(popup_2154f603bea8ded17b8feab5c5b0bbe1)
+        ;
+
+        
+    
+    
+            var circle_604839aac59a4254bac9153a92cc0a6f = L.circle(
+                [37.20276132746098, 35.0925148146641],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_cf8992f76b874ce05dc6e5fca4070013 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_a0c128bb1170954bd4a4f882faf2ce21 = $(`<div id="html_a0c128bb1170954bd4a4f882faf2ce21" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_cf8992f76b874ce05dc6e5fca4070013.setContent(html_a0c128bb1170954bd4a4f882faf2ce21);
+            
+        
+
+        circle_604839aac59a4254bac9153a92cc0a6f.bindPopup(popup_cf8992f76b874ce05dc6e5fca4070013)
+        ;
+
+        
+    
+    
+            var circle_4c1064d0bc4a53d85ced9bfeb1dd7a27 = L.circle(
+                [39.95424064818743, 41.436146336670895],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_2380a80304ae1c4ac2bed55ab2dd9c26 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_0a54a796c100adb51c3ccb556ff03264 = $(`<div id="html_0a54a796c100adb51c3ccb556ff03264" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_2380a80304ae1c4ac2bed55ab2dd9c26.setContent(html_0a54a796c100adb51c3ccb556ff03264);
+            
+        
+
+        circle_4c1064d0bc4a53d85ced9bfeb1dd7a27.bindPopup(popup_2380a80304ae1c4ac2bed55ab2dd9c26)
+        ;
+
+        
+    
+    
+            var circle_0f3e260dbbf521e247e6562bcaace507 = L.circle(
+                [39.08434617067291, 35.559517938925374],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_cfc4dea78c8cf0c5a5b14b59bb94a97e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_b98af418d742ee9ddd416def940ecc6a = $(`<div id="html_b98af418d742ee9ddd416def940ecc6a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_cfc4dea78c8cf0c5a5b14b59bb94a97e.setContent(html_b98af418d742ee9ddd416def940ecc6a);
+            
+        
+
+        circle_0f3e260dbbf521e247e6562bcaace507.bindPopup(popup_cfc4dea78c8cf0c5a5b14b59bb94a97e)
+        ;
+
+        
+    
+    
+            var circle_3669adec5153cbcdd17d1ec7087b5256 = L.circle(
+                [39.864254136875445, 30.502811561181296],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_1f72ee4a91bbf52f78adb2b2ce3415e5 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8fd1f208017954fb34b001f12108fc94 = $(`<div id="html_8fd1f208017954fb34b001f12108fc94" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_1f72ee4a91bbf52f78adb2b2ce3415e5.setContent(html_8fd1f208017954fb34b001f12108fc94);
+            
+        
+
+        circle_3669adec5153cbcdd17d1ec7087b5256.bindPopup(popup_1f72ee4a91bbf52f78adb2b2ce3415e5)
+        ;
+
+        
+    
+    
+            var circle_d3bdb915b68e3cb5c7ac10df642c0811 = L.circle(
+                [38.56656349247709, 27.294490335594517],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_5f3c10a238c7fee1dfbe33e1097cc80c = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_90dfd4c0929e550467863ffcc7643ed1 = $(`<div id="html_90dfd4c0929e550467863ffcc7643ed1" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_5f3c10a238c7fee1dfbe33e1097cc80c.setContent(html_90dfd4c0929e550467863ffcc7643ed1);
+            
+        
+
+        circle_d3bdb915b68e3cb5c7ac10df642c0811.bindPopup(popup_5f3c10a238c7fee1dfbe33e1097cc80c)
+        ;
+
+        
+    
+    
+            var circle_1491552bf55a7e5d8d3487d290b2749d = L.circle(
+                [39.817534078010766, 29.985710693119312],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_da3eed601c9dc2464b359a38b4e42245 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_a57ff10a3d38c9e58e69ebac8daf7562 = $(`<div id="html_a57ff10a3d38c9e58e69ebac8daf7562" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_da3eed601c9dc2464b359a38b4e42245.setContent(html_a57ff10a3d38c9e58e69ebac8daf7562);
+            
+        
+
+        circle_1491552bf55a7e5d8d3487d290b2749d.bindPopup(popup_da3eed601c9dc2464b359a38b4e42245)
+        ;
+
+        
+    
+    
+            var circle_b08e4e8f78d8b0381a4226c11ecf0b06 = L.circle(
+                [39.50727142866482, 26.991465606807523],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_b57504c4be84347cde10950854833b05 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_af4e580ba971647dc21bb8a5ed057f26 = $(`<div id="html_af4e580ba971647dc21bb8a5ed057f26" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_b57504c4be84347cde10950854833b05.setContent(html_af4e580ba971647dc21bb8a5ed057f26);
+            
+        
+
+        circle_b08e4e8f78d8b0381a4226c11ecf0b06.bindPopup(popup_b57504c4be84347cde10950854833b05)
+        ;
+
+        
+    
+    
+            var circle_2758a7edfe906774aca82a8994f6cb18 = L.circle(
+                [37.58329978846163, 40.10364888986854],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_45f8e62dbffd5b8bd59485f478ad94c7 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_2cc3738698fbd51a1bfe25db7dcd43ad = $(`<div id="html_2cc3738698fbd51a1bfe25db7dcd43ad" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_45f8e62dbffd5b8bd59485f478ad94c7.setContent(html_2cc3738698fbd51a1bfe25db7dcd43ad);
+            
+        
+
+        circle_2758a7edfe906774aca82a8994f6cb18.bindPopup(popup_45f8e62dbffd5b8bd59485f478ad94c7)
+        ;
+
+        
+    
+    
+            var circle_3f841e86569ad8d67a58427b9bf95e31 = L.circle(
+                [36.77227445603065, 30.863505310783246],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_f7ad98b197190d37d3ed602f8395765d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_a2172852e0f25f234580b2802fc223c7 = $(`<div id="html_a2172852e0f25f234580b2802fc223c7" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_f7ad98b197190d37d3ed602f8395765d.setContent(html_a2172852e0f25f234580b2802fc223c7);
+            
+        
+
+        circle_3f841e86569ad8d67a58427b9bf95e31.bindPopup(popup_f7ad98b197190d37d3ed602f8395765d)
+        ;
+
+        
+    
+    
+            var circle_46b88685cb11036180a4ef2b40dff91f = L.circle(
+                [36.91763109702679, 35.51157663221356],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_221231c4da51d6231a6d39c10f71fec2 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_7f51ba3573d4d485767a0688761ee045 = $(`<div id="html_7f51ba3573d4d485767a0688761ee045" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_221231c4da51d6231a6d39c10f71fec2.setContent(html_7f51ba3573d4d485767a0688761ee045);
+            
+        
+
+        circle_46b88685cb11036180a4ef2b40dff91f.bindPopup(popup_221231c4da51d6231a6d39c10f71fec2)
+        ;
+
+        
+    
+    
+            var circle_7cb78d29583d4e6d3efa9e13592f2f8b = L.circle(
+                [38.95937349574146, 35.701836382544904],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_096a29e2a99f4b4a47fb65235b5d9651 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_2e2a2205e8a571264967dc04aace5fde = $(`<div id="html_2e2a2205e8a571264967dc04aace5fde" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_096a29e2a99f4b4a47fb65235b5d9651.setContent(html_2e2a2205e8a571264967dc04aace5fde);
+            
+        
+
+        circle_7cb78d29583d4e6d3efa9e13592f2f8b.bindPopup(popup_096a29e2a99f4b4a47fb65235b5d9651)
+        ;
+
+        
+    
+    
+            var circle_885deee6101e441066110394f51e8453 = L.circle(
+                [36.82703034602994, 34.99612422200735],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_1e3d33b3ec9f2bb7374070f2f24200d2 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8464620873fac453af335db66c4b73c3 = $(`<div id="html_8464620873fac453af335db66c4b73c3" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_1e3d33b3ec9f2bb7374070f2f24200d2.setContent(html_8464620873fac453af335db66c4b73c3);
+            
+        
+
+        circle_885deee6101e441066110394f51e8453.bindPopup(popup_1e3d33b3ec9f2bb7374070f2f24200d2)
+        ;
+
+        
+    
+    
+            var circle_39237f34a4f96f5f5177fd2a58f024e1 = L.circle(
+                [40.102298493956646, 41.60069056563019],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_fafe9798e542c84909cc61175839fb81 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_69ba9f07d62d67b860031012345a253b = $(`<div id="html_69ba9f07d62d67b860031012345a253b" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_fafe9798e542c84909cc61175839fb81.setContent(html_69ba9f07d62d67b860031012345a253b);
+            
+        
+
+        circle_39237f34a4f96f5f5177fd2a58f024e1.bindPopup(popup_fafe9798e542c84909cc61175839fb81)
+        ;
+
+        
+    
+    
+            var circle_8b306470af81849e086d684c87c35234 = L.circle(
+                [39.6283689746727, 33.246435795003975],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_e02358edfb24baf23d0d81f72276777d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c541473619201ff99f02766ac79c25e1 = $(`<div id="html_c541473619201ff99f02766ac79c25e1" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_e02358edfb24baf23d0d81f72276777d.setContent(html_c541473619201ff99f02766ac79c25e1);
+            
+        
+
+        circle_8b306470af81849e086d684c87c35234.bindPopup(popup_e02358edfb24baf23d0d81f72276777d)
+        ;
+
+        
+    
+    
+            var circle_283c1c0c83c0fd005adefc8663e1148a = L.circle(
+                [41.3303944327776, 36.0831875473246],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_3b5697a47a8253f4705c94cd3e8a06c5 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_abcff42a7496e3c85c117540675f3322 = $(`<div id="html_abcff42a7496e3c85c117540675f3322" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_3b5697a47a8253f4705c94cd3e8a06c5.setContent(html_abcff42a7496e3c85c117540675f3322);
+            
+        
+
+        circle_283c1c0c83c0fd005adefc8663e1148a.bindPopup(popup_3b5697a47a8253f4705c94cd3e8a06c5)
+        ;
+
+        
+    
+    
+            var circle_4c1c0629a2d0c1f69bd61212dc681874 = L.circle(
+                [40.90685917503138, 30.41873436556493],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_74e6345219689eb0d03e01a638434e2d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_7c9bb30ea7447a4a62c0b7a889739b03 = $(`<div id="html_7c9bb30ea7447a4a62c0b7a889739b03" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_74e6345219689eb0d03e01a638434e2d.setContent(html_7c9bb30ea7447a4a62c0b7a889739b03);
+            
+        
+
+        circle_4c1c0629a2d0c1f69bd61212dc681874.bindPopup(popup_74e6345219689eb0d03e01a638434e2d)
+        ;
+
+        
+    
+    
+            var circle_d9be1dc6450eabd926784aba917f64b0 = L.circle(
+                [41.28797696688773, 28.620896534750944],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_90abcc0c040876809c354619b2c96fa9 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_b93100d00eb84b69d23e3c6e8a92066c = $(`<div id="html_b93100d00eb84b69d23e3c6e8a92066c" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_90abcc0c040876809c354619b2c96fa9.setContent(html_b93100d00eb84b69d23e3c6e8a92066c);
+            
+        
+
+        circle_d9be1dc6450eabd926784aba917f64b0.bindPopup(popup_90abcc0c040876809c354619b2c96fa9)
+        ;
+
+        
+    
+    
+            var circle_9355857bbfc463dfde4a8edcf92c90dc = L.circle(
+                [36.60284331034293, 35.60629212226371],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_709429ff4f5f1e308e3212bfd95903ef = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9e945e805b2e4d960a4d9b38914949d1 = $(`<div id="html_9e945e805b2e4d960a4d9b38914949d1" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_709429ff4f5f1e308e3212bfd95903ef.setContent(html_9e945e805b2e4d960a4d9b38914949d1);
+            
+        
+
+        circle_9355857bbfc463dfde4a8edcf92c90dc.bindPopup(popup_709429ff4f5f1e308e3212bfd95903ef)
+        ;
+
+        
+    
+    
+            var circle_3e78ee22be99a88e51715afbb2ca451b = L.circle(
+                [37.56559788647459, 34.2744373738371],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_d9e030994651d7147f8f9d9305f13015 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_fc90190093e8afc60c4d81f6748ddc2a = $(`<div id="html_fc90190093e8afc60c4d81f6748ddc2a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_d9e030994651d7147f8f9d9305f13015.setContent(html_fc90190093e8afc60c4d81f6748ddc2a);
+            
+        
+
+        circle_3e78ee22be99a88e51715afbb2ca451b.bindPopup(popup_d9e030994651d7147f8f9d9305f13015)
+        ;
+
+        
+    
+    
+            var circle_129ade2cc7f2e53125a362a1eb06cb75 = L.circle(
+                [37.51932519019503, 32.71558445975409],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_bd67cebab8a31ae149ff9cef23ee4f5f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1b7f12f4f414fadf56335152739a2495 = $(`<div id="html_1b7f12f4f414fadf56335152739a2495" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_bd67cebab8a31ae149ff9cef23ee4f5f.setContent(html_1b7f12f4f414fadf56335152739a2495);
+            
+        
+
+        circle_129ade2cc7f2e53125a362a1eb06cb75.bindPopup(popup_bd67cebab8a31ae149ff9cef23ee4f5f)
+        ;
+
+        
+    
+    
+            var circle_d7b2d2efb69c3db210ec87e427b8b666 = L.circle(
+                [41.20557574449944, 31.53181419045105],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cadetblue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_8fe680525be4ee41ed37a5603cd6064f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_4b00d2483737e9da8afe6a62dc80a61a = $(`<div id="html_4b00d2483737e9da8afe6a62dc80a61a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_8fe680525be4ee41ed37a5603cd6064f.setContent(html_4b00d2483737e9da8afe6a62dc80a61a);
+            
+        
+
+        circle_d7b2d2efb69c3db210ec87e427b8b666.bindPopup(popup_8fe680525be4ee41ed37a5603cd6064f)
+        ;
+
+        
+    
+    
+            var circle_ddc505e0ef2d09c62909ed0d6a032828 = L.circle(
+                [40.32678382690122, 32.87362193905464],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_9ea560208d5f2aec874bc853ff55fe46 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_08d72a07192c3ef5d242d0e76dcbc70f = $(`<div id="html_08d72a07192c3ef5d242d0e76dcbc70f" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_9ea560208d5f2aec874bc853ff55fe46.setContent(html_08d72a07192c3ef5d242d0e76dcbc70f);
+            
+        
+
+        circle_ddc505e0ef2d09c62909ed0d6a032828.bindPopup(popup_9ea560208d5f2aec874bc853ff55fe46)
+        ;
+
+        
+    
+    
+            var circle_7f81bbf5e909ee2e1afe3e872a6f9341 = L.circle(
+                [39.77270562074142, 41.52035582368763],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cadetblue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_9a26bd27b0a7f0ea2ce284c6137928e0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_75ac81a72da593f4e2d0aa6867643309 = $(`<div id="html_75ac81a72da593f4e2d0aa6867643309" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_9a26bd27b0a7f0ea2ce284c6137928e0.setContent(html_75ac81a72da593f4e2d0aa6867643309);
+            
+        
+
+        circle_7f81bbf5e909ee2e1afe3e872a6f9341.bindPopup(popup_9a26bd27b0a7f0ea2ce284c6137928e0)
+        ;
+
+        
+    
+    
+            var circle_7801c0cd32573a8826e704eed8096dec = L.circle(
+                [39.2287137320737, 30.24286306454889],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_70f37c64141b724e1c0e29590cb3bd73 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e970897cde573e58148e5675690c4264 = $(`<div id="html_e970897cde573e58148e5675690c4264" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_70f37c64141b724e1c0e29590cb3bd73.setContent(html_e970897cde573e58148e5675690c4264);
+            
+        
+
+        circle_7801c0cd32573a8826e704eed8096dec.bindPopup(popup_70f37c64141b724e1c0e29590cb3bd73)
+        ;
+
+        
+    
+    
+            var circle_cdad09344329f6610b2c9ef2e0b7dc2d = L.circle(
+                [39.94392984753029, 29.463415904188892],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_ff7fb36aa0a6e14a7d1315d1ef8f8fba = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_cee8364d3433e6d3e756605b7829282e = $(`<div id="html_cee8364d3433e6d3e756605b7829282e" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_ff7fb36aa0a6e14a7d1315d1ef8f8fba.setContent(html_cee8364d3433e6d3e756605b7829282e);
+            
+        
+
+        circle_cdad09344329f6610b2c9ef2e0b7dc2d.bindPopup(popup_ff7fb36aa0a6e14a7d1315d1ef8f8fba)
+        ;
+
+        
+    
+    
+            var circle_056736d6f0f6926fb9945d56570b5a3e = L.circle(
+                [37.217303276600006, 36.982106017232205],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_e75a82348975ea594d582a41920091bf = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_b6e642158db6871dba4734d11a14a064 = $(`<div id="html_b6e642158db6871dba4734d11a14a064" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_e75a82348975ea594d582a41920091bf.setContent(html_b6e642158db6871dba4734d11a14a064);
+            
+        
+
+        circle_056736d6f0f6926fb9945d56570b5a3e.bindPopup(popup_e75a82348975ea594d582a41920091bf)
+        ;
+
+        
+    
+    
+            var circle_e38fe2365c4d920cf7620c70fb22493b = L.circle(
+                [37.38019113723959, 38.128363948233996],
+                {"bubblingMouseEvents": true, "color": "teal", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "teal", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_88b95c3ac68ab6935a2b02ea7a210c53 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ebccdec141f340a0923fc718f5db04e2 = $(`<div id="html_ebccdec141f340a0923fc718f5db04e2" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_88b95c3ac68ab6935a2b02ea7a210c53.setContent(html_ebccdec141f340a0923fc718f5db04e2);
+            
+        
+
+        circle_e38fe2365c4d920cf7620c70fb22493b.bindPopup(popup_88b95c3ac68ab6935a2b02ea7a210c53)
+        ;
+
+        
+    
+    
+            var circle_8c0457c442953fbaaeed07a0a970a73f = L.circle(
+                [38.078417950675885, 40.51273457346443],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_0f8b5bc3ef18f00b4f56ffaf1b6455fd = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c66a308a62164ad5b2be9cb7b8820832 = $(`<div id="html_c66a308a62164ad5b2be9cb7b8820832" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_0f8b5bc3ef18f00b4f56ffaf1b6455fd.setContent(html_c66a308a62164ad5b2be9cb7b8820832);
+            
+        
+
+        circle_8c0457c442953fbaaeed07a0a970a73f.bindPopup(popup_0f8b5bc3ef18f00b4f56ffaf1b6455fd)
+        ;
+
+        
+    
+    
+            var circle_27b791c00436b690e27e93a19ce9f5ac = L.circle(
+                [40.3115497522541, 32.69494337608286],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_6fed777a3c1cfd5bd1be2a65ad2a865b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_0540c8e17fea02a27059e9db42a8b76d = $(`<div id="html_0540c8e17fea02a27059e9db42a8b76d" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_6fed777a3c1cfd5bd1be2a65ad2a865b.setContent(html_0540c8e17fea02a27059e9db42a8b76d);
+            
+        
+
+        circle_27b791c00436b690e27e93a19ce9f5ac.bindPopup(popup_6fed777a3c1cfd5bd1be2a65ad2a865b)
+        ;
+
+        
+    
+    
+            var circle_e3fa11f3ffccd5ca1d7f4e58496b1306 = L.circle(
+                [40.829091822634105, 30.271452880933666],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_2e3292b79f86a8f37a405204f617dd64 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f50164fa8bbc71860ee8c37b983299fe = $(`<div id="html_f50164fa8bbc71860ee8c37b983299fe" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_2e3292b79f86a8f37a405204f617dd64.setContent(html_f50164fa8bbc71860ee8c37b983299fe);
+            
+        
+
+        circle_e3fa11f3ffccd5ca1d7f4e58496b1306.bindPopup(popup_2e3292b79f86a8f37a405204f617dd64)
+        ;
+
+        
+    
+    
+            var circle_bf4fc7088c377b93f6a30c964028172d = L.circle(
+                [40.58713855307177, 30.251770706159146],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_a73cfe5c6ecdcc920e308a43aadd98e8 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1b755a0b9bbe6bc038c7ce29fce69037 = $(`<div id="html_1b755a0b9bbe6bc038c7ce29fce69037" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_a73cfe5c6ecdcc920e308a43aadd98e8.setContent(html_1b755a0b9bbe6bc038c7ce29fce69037);
+            
+        
+
+        circle_bf4fc7088c377b93f6a30c964028172d.bindPopup(popup_a73cfe5c6ecdcc920e308a43aadd98e8)
+        ;
+
+        
+    
+    
+            var circle_61208b225a9e77eb7e08be67630fde44 = L.circle(
+                [39.69224639233325, 26.542685179754837],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_b98b2d12d3d019b1c866bbe79ad56e35 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1df2ebdb1d7cc4ef61a8c0bd1710384a = $(`<div id="html_1df2ebdb1d7cc4ef61a8c0bd1710384a" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_b98b2d12d3d019b1c866bbe79ad56e35.setContent(html_1df2ebdb1d7cc4ef61a8c0bd1710384a);
+            
+        
+
+        circle_61208b225a9e77eb7e08be67630fde44.bindPopup(popup_b98b2d12d3d019b1c866bbe79ad56e35)
+        ;
+
+        
+    
+    
+            var circle_04a3afcc1fa5a064e1d4218db2627718 = L.circle(
+                [36.53358295755969, 30.883686995946274],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_7721d412030fc7f8336fbc8dcc5ebc61 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1232c6ba996db2b52385ea3ef4500565 = $(`<div id="html_1232c6ba996db2b52385ea3ef4500565" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_7721d412030fc7f8336fbc8dcc5ebc61.setContent(html_1232c6ba996db2b52385ea3ef4500565);
+            
+        
+
+        circle_04a3afcc1fa5a064e1d4218db2627718.bindPopup(popup_7721d412030fc7f8336fbc8dcc5ebc61)
+        ;
+
+        
+    
+    
+            var circle_a2d4012c5f02baab20e095db5e33c530 = L.circle(
+                [40.74841652719198, 30.709730364160944],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_58a46c83d930711cc26839d71661ca2f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_bc71e95a8bf186d287798acad9219158 = $(`<div id="html_bc71e95a8bf186d287798acad9219158" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_58a46c83d930711cc26839d71661ca2f.setContent(html_bc71e95a8bf186d287798acad9219158);
+            
+        
+
+        circle_a2d4012c5f02baab20e095db5e33c530.bindPopup(popup_58a46c83d930711cc26839d71661ca2f)
+        ;
+
+        
+    
+    
+            var circle_500666ad6bcea4715c6e551f72333d72 = L.circle(
+                [39.631584951384454, 30.41708057427526],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_58a65c376724193c67ccec950154daa0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_b52c6e220ad2bfd81f3bd981af113238 = $(`<div id="html_b52c6e220ad2bfd81f3bd981af113238" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_58a65c376724193c67ccec950154daa0.setContent(html_b52c6e220ad2bfd81f3bd981af113238);
+            
+        
+
+        circle_500666ad6bcea4715c6e551f72333d72.bindPopup(popup_58a65c376724193c67ccec950154daa0)
+        ;
+
+        
+    
+    
+            var circle_6dba097a592a80e17e2e0ff66c5b0f92 = L.circle(
+                [41.59059461434994, 36.52488661778867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_ebe5c9a68e6b1906635aef56118eaa9b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_4adf52ddd2c39e604ca8b97d20a5429f = $(`<div id="html_4adf52ddd2c39e604ca8b97d20a5429f" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_ebe5c9a68e6b1906635aef56118eaa9b.setContent(html_4adf52ddd2c39e604ca8b97d20a5429f);
+            
+        
+
+        circle_6dba097a592a80e17e2e0ff66c5b0f92.bindPopup(popup_ebe5c9a68e6b1906635aef56118eaa9b)
+        ;
+
+        
+    
+    
+            var circle_0a73d69a2dc41e945c7c841d9298f1fa = L.circle(
+                [37.08477552403635, 37.49871926866524],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_f6776c5483b445910c24a646c8eb5dfe = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8a4d087872d0303a890844ff83cf47f1 = $(`<div id="html_8a4d087872d0303a890844ff83cf47f1" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_f6776c5483b445910c24a646c8eb5dfe.setContent(html_8a4d087872d0303a890844ff83cf47f1);
+            
+        
+
+        circle_0a73d69a2dc41e945c7c841d9298f1fa.bindPopup(popup_f6776c5483b445910c24a646c8eb5dfe)
+        ;
+
+        
+    
+    
+            var circle_ebe5565d875ca5a0583074bbd6b41cfd = L.circle(
+                [39.089891860658874, 27.07847367078831],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_527737287fde69163d9526a448b2f405 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8e57dce5983a0caaeca0597ea69512e6 = $(`<div id="html_8e57dce5983a0caaeca0597ea69512e6" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_527737287fde69163d9526a448b2f405.setContent(html_8e57dce5983a0caaeca0597ea69512e6);
+            
+        
+
+        circle_ebe5565d875ca5a0583074bbd6b41cfd.bindPopup(popup_527737287fde69163d9526a448b2f405)
+        ;
+
+        
+    
+    
+            var circle_797045671051079b9e0b8805cc315400 = L.circle(
+                [36.92042161944717, 30.614997725165505],
+                {"bubblingMouseEvents": true, "color": "cadetblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cadetblue", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_e7eec503ca986b9fc5f1c7ea98d7e38a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_adc90d9a03302acf7c5e6c5394f500f7 = $(`<div id="html_adc90d9a03302acf7c5e6c5394f500f7" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_e7eec503ca986b9fc5f1c7ea98d7e38a.setContent(html_adc90d9a03302acf7c5e6c5394f500f7);
+            
+        
+
+        circle_797045671051079b9e0b8805cc315400.bindPopup(popup_e7eec503ca986b9fc5f1c7ea98d7e38a)
+        ;
+
+        
+    
+    
+            var circle_6e602562da6399d04f09c80e791a49e8 = L.circle(
+                [39.008793339465015, 35.28887365747564],
+                {"bubblingMouseEvents": true, "color": "teal", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "teal", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_6cda8abad6998e856bf67aa1981ce436 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_6192dae55428d2ae4d418775397677f7 = $(`<div id="html_6192dae55428d2ae4d418775397677f7" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_6cda8abad6998e856bf67aa1981ce436.setContent(html_6192dae55428d2ae4d418775397677f7);
+            
+        
+
+        circle_6e602562da6399d04f09c80e791a49e8.bindPopup(popup_6cda8abad6998e856bf67aa1981ce436)
+        ;
+
+        
+    
+    
+            var circle_58f21d908f65bb13a656a4a2642fa6c1 = L.circle(
+                [38.50318951280296, 34.49841174107782],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_d242d9556b52e7f5bba18b18f5705981 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_462b06647a8f1abc36b1f6d4059c3e74 = $(`<div id="html_462b06647a8f1abc36b1f6d4059c3e74" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_d242d9556b52e7f5bba18b18f5705981.setContent(html_462b06647a8f1abc36b1f6d4059c3e74);
+            
+        
+
+        circle_58f21d908f65bb13a656a4a2642fa6c1.bindPopup(popup_d242d9556b52e7f5bba18b18f5705981)
+        ;
+
+        
+    
+    
+            var circle_70fb3ac3a93f89ecd4d2d6dbc6e608ed = L.circle(
+                [39.97779750153042, 30.3164957223931],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_c6bbf89b25c64abde2abc94c47073bcc = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_cab784505b4f998ae8d81e28060870db = $(`<div id="html_cab784505b4f998ae8d81e28060870db" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_c6bbf89b25c64abde2abc94c47073bcc.setContent(html_cab784505b4f998ae8d81e28060870db);
+            
+        
+
+        circle_70fb3ac3a93f89ecd4d2d6dbc6e608ed.bindPopup(popup_c6bbf89b25c64abde2abc94c47073bcc)
+        ;
+
+        
+    
+    
+            var circle_bb540b3536842027ca9398fcac7c491b = L.circle(
+                [40.589195573739204, 30.170805231205186],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightred", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_7fbb01d734198c0aea135974bf218ddd = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_d45d1b6dad80c2630d27d415762c3eb4 = $(`<div id="html_d45d1b6dad80c2630d27d415762c3eb4" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup B)</h4>     <ul>         <li>**1. Altyapı Eksikliği:** Temel hizmetlerin (yol, kanalizasyon) yetersiz kalması.</li>         <li>**2. Kaçak Yapılaşma:** Ekonomik zorluklar nedeniyle ruhsatsız konut inşası.</li>         <li>**3. Kentsel Dönüşüm Sorunları:** Dönüşümün yavaş ve rant odaklı ilerlemesi.</li>         <li>**4. Tarım Arazisi Kaybı:** Verimli toprakların yerleşime açılması.</li>         <li>**5. Coğrafi Baskı:** Dere yatakları ve riskli alanlara plansız yerleşim.</li>     </ul>     </div>`)[0];
+                popup_7fbb01d734198c0aea135974bf218ddd.setContent(html_d45d1b6dad80c2630d27d415762c3eb4);
+            
+        
+
+        circle_bb540b3536842027ca9398fcac7c491b.bindPopup(popup_7fbb01d734198c0aea135974bf218ddd)
+        ;
+
+        
+    
+    
+            var circle_c01931d0aa37e4f0987ee9c0aab12fc6 = L.circle(
+                [37.61487086908741, 38.44260069967792],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_1ccc01ffd682ef366eaa6dc25b9ebe1d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_4fcf43b1ffe65248c8f52684ff2e7b03 = $(`<div id="html_4fcf43b1ffe65248c8f52684ff2e7b03" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup C)</h4>     <ul>         <li>**1. Sosyal Dışlanma:** Düşük gelirli grupların merkez dışına itilmesi.</li>         <li>**2. Mevzuat Boşlukları:** İmar kanunlarında karışıklık ve denetim boşlukları.</li>         <li>**3. Yüksek Yoğunluk:** Mevcut parsellerde kontrolsüz kat artışları.</li>         <li>**4. Mülkiyet Sorunları:** Tapu ve kadastro uyuşmazlıklarının yapılaşmayı zorlaması.</li>         <li>**5. Yatay Yayılma:** Şehirlerin plansız bir şekilde geniş alanlara yayılması.</li>     </ul>     </div>`)[0];
+                popup_1ccc01ffd682ef366eaa6dc25b9ebe1d.setContent(html_4fcf43b1ffe65248c8f52684ff2e7b03);
+            
+        
+
+        circle_c01931d0aa37e4f0987ee9c0aab12fc6.bindPopup(popup_1ccc01ffd682ef366eaa6dc25b9ebe1d)
+        ;
+
+        
+    
+    
+            var circle_b2c87647b4c52f7e441e21c37d195cc9 = L.circle(
+                [38.50806877329108, 26.94637776598567],
+                {"bubblingMouseEvents": true, "color": "darkgreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkgreen", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10000, "stroke": true, "weight": 3}
+            ).addTo(map_c01f67ac892dacf463d41b01df3c71f8);
+        
+    
+        var popup_9dbd7685ea4d7e6a3d658e4a6f8d7222 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_da0f15545e1398108f88e7ab7d45d5d4 = $(`<div id="html_da0f15545e1398108f88e7ab7d45d5d4" style="width: 100.0%; height: 100.0%;">     <h4>Çarpık Kentleşme Nedenleri (Grup A)</h4>     <ul>         <li>**1. Hızlı Göç:** Kontrolsüz nüfus akışı ve kentlerin büyümesi.</li>         <li>**2. İmar Afları:** Kaçak yapıları yasallaştırarak plansızlığı teşvik.</li>         <li>**3. Arsa Spekülasyonu:** Emlak fiyatlarındaki düzensiz ve yüksek artışlar.</li>         <li>**4. Planlama Eksikliği:** Bölgesel planların hızlı gelişime ayak uyduramaması.</li>         <li>**5. Zayıf Denetim:** Ruhsat ve yapı süreçlerindeki yetersizlikler.</li>     </ul>     </div>`)[0];
+                popup_9dbd7685ea4d7e6a3d658e4a6f8d7222.setContent(html_da0f15545e1398108f88e7ab7d45d5d4);
+            
+        
+
+        circle_b2c87647b4c52f7e441e21c37d195cc9.bindPopup(popup_9dbd7685ea4d7e6a3d658e4a6f8d7222)
+        ;
+
+        
+    
+</script>
+</html>
